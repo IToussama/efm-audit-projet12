@@ -1,0 +1,16 @@
+date_utc=2026-12-15 23:58:32
+identite : uid=1000(oussama) gid=1000(oussama) groups=1000(oussama),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),101(lxd)
+drwxr-sr-x  2 _aide adm             4096 déc.  15 11:40 /var/log/aide
+drwxr-x---  2 root  adm             4096 déc.  14 19:38 /var/log/audit
+drwxr-sr-x+ 3 root  systemd-journal 4096 déc.  12 17:41 /var/log/journal
+-rw-r----- 1 _aide  adm    8702 déc.  15 11:40 /var/log/aide/aide.log
+-rw-r----- 1 root   adm 1958069 déc.  15 23:58 /var/log/audit/audit.log
+-rw-r----- 1 syslog adm  201336 déc.  15 23:58 /var/log/auth.log
+-rw-r----- 1 syslog adm 1023905 déc.  15 23:55 /var/log/syslog
+LECTURE audit.log sans sudo        : OUI
+LECTURE auth.log sans sudo         : OUI
+LECTURE syslog sans sudo           : OUI
+LECTURE aide.log sans sudo         : OUI
+LECTURE journald (ssh) sans sudo   : OUI
+ECRITURE audit.log sans sudo       : NON
+ECRITURE auth.log sans sudo        : NON

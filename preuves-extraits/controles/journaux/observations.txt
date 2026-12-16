@@ -1,0 +1,113 @@
+=== 1. auditd.conf (complet, sans commentaires)
+local_events = yes
+write_logs = yes
+log_file = /var/log/audit/audit.log
+log_group = adm
+log_format = ENRICHED
+flush = INCREMENTAL_ASYNC
+freq = 50
+max_log_file = 8
+num_logs = 5
+priority_boost = 4
+name_format = NONE
+max_log_file_action = ROTATE
+space_left = 75
+space_left_action = SYSLOG
+verify_email = yes
+action_mail_acct = root
+admin_space_left = 50
+admin_space_left_action = SUSPEND
+disk_full_action = SUSPEND
+disk_error_action = SUSPEND
+use_libwrap = yes
+tcp_listen_queue = 5
+tcp_max_per_addr = 1
+tcp_client_max_idle = 0
+transport = TCP
+krb5_principal = auditd
+distribute_network = no
+q_depth = 2000
+overflow_action = SYSLOG
+max_restarts = 10
+plugin_dir = /etc/audit/plugins.d
+end_of_event_timeout = 2
+
+=== 2. journald : persistance, retention, taille
+[Journal]
+[Journal]
+ForwardToSyslog=yes
+drwxr-sr-x+ 3 root systemd-journal 4096 déc.  12 17:41 /var/log/journal
+Archived and active journals take up 31.1M in the file system.
+
+=== 3. rsyslog + format horodatage
+active
+ls: cannot access '/var/log/ufw.log': No such file or directory
+-rw-r----- 1 syslog adm 112560 déc.  14 18:54 /var/log/auth.log
+-rw-r----- 1 syslog adm 419200 déc.  14 15:53 /var/log/kern.log
+-rw-r----- 1 syslog adm 869959 déc.  14 18:50 /var/log/syslog
+2026-12-14T18:54:32.072138+00:00 uball sudo: pam_unix(sudo:session): session opened for user root(uid=0) by oussama(uid=1000)
+
+=== 4. logrotate
+weekly
+su root adm
+rotate 4
+create
+include /etc/logrotate.d
+/var/log/syslog
+/var/log/mail.log
+/var/log/kern.log
+/var/log/auth.log
+/var/log/user.log
+/var/log/cron.log
+{
+	rotate 4
+	weekly
+	missingok
+	notifempty
+	compress
+	delaycompress
+	sharedscripts
+	postrotate
+		/usr/lib/rsyslog/rsyslog-rotate
+	endscript
+}
+NEXT                           LEFT LAST                        PASSED UNIT            ACTIVATES
+Tue 2026-12-15 00:00:00 UTC 5h 5min Mon 2026-12-14 00:00:15 UTC      - logrotate.timer logrotate.service
+
+1 timers listed.
+Pass --all to see loaded but inactive timers, too.
+
+=== 5. AIDE : planification et base systeme
+Tue 2026-12-15 02:11:00 UTC       7h Mon 2026-12-14 09:36:06 UTC            - dailyaidecheck.timer           dailyaidecheck.service
+[Unit]
+Description=Daily AIDE check
+[Timer]
+OnCalendar=*-*-* 01:50:00
+RandomizedDelaySec=2h
+Persistent=true
+[Install]
+WantedBy=timers.target
+ls: cannot access '/etc/cron.daily/aide': No such file or directory
+CONFIG="/etc/aide/aide.conf"
+COMMAND=update
+COPYNEWDB=no
+TRUNCATEDETAILS=no
+FILTERUPDATES=no
+FILTERINSTALLATIONS=no
+LINES=1000
+NOISE=""
+AIDEARGS=""
+CRONEXITHOOK=""
+total 8
+drwx------  2 _aide root 4096 déc.  14 09:36 .
+drwxr-xr-x 47 root  root 4096 déc.  13 17:21 ..
+déc. 13 02:07:25 uball dailyaidecheck[117537]: fold: write error: Broken pipe
+déc. 13 02:07:25 uball systemd[1]: dailyaidecheck.service: Main process exited, code=exited, status=1/FAILURE
+déc. 13 02:07:25 uball systemd[1]: dailyaidecheck.service: Failed with result 'exit-code'.
+déc. 13 02:07:25 uball systemd[1]: Failed to start dailyaidecheck.service - daily AIDE check.
+déc. 14 09:36:06 uball systemd[1]: Starting dailyaidecheck.service - daily AIDE check...
+déc. 14 09:36:07 uball dailyaidecheck[158563]: WARN: mail or s-nail not installed, cannot send mail. See /usr/share/doc/aide-common/README.Debian.gz for more information.
+déc. 14 09:36:07 uball dailyaidecheck[158562]: fold: write error: Broken pipe
+déc. 14 09:36:07 uball systemd[1]: dailyaidecheck.service: Main process exited, code=exited, status=1/FAILURE
+déc. 14 09:36:07 uball systemd[1]: dailyaidecheck.service: Failed with result 'exit-code'.
+déc. 14 09:36:07 uball systemd[1]: Failed to start dailyaidecheck.service - daily AIDE check.

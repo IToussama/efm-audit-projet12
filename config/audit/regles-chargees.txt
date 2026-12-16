@@ -1,0 +1,15 @@
+-w /etc/efm-audit/demo.conf -p wa -k efm_demo
+-w /etc/passwd -p wa -k identite
+-w /etc/shadow -p wa -k identite
+-w /etc/group -p wa -k identite
+-w /etc/gshadow -p wa -k identite
+-w /etc/sudoers -p wa -k privileges
+-w /etc/sudoers.d -p wa -k privileges
+-a always,exit -F arch=b64 -S execve -C uid!=euid -F auid!=-1 -F key=elevation
+-a always,exit -F arch=b32 -S execve -C uid!=euid -F auid!=-1 -F key=elevation
+-w /etc/audit -p wa -k config_audit
+-w /etc/aide -p wa -k config_aide
+-w /var/lib/aide-efm -p wa -k base_aide
+-w /etc/ssh/sshd_config -p wa -k config_ssh
+-w /etc/ssh/sshd_config.d -p wa -k config_ssh
+-a always,exit -S all -F dir=/var/log/audit/ -F perm=wa -F auid>=1000 -F auid!=-1 -F key=journaux_audit

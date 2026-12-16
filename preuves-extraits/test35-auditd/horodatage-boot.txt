@@ -1,0 +1,12 @@
+--- debut du boot
+2026-12-14T14:19:18.817471+00:00 uball kernel: Linux version 6.8.0-155-generic (buildd@lcy02-amd64-014) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #155-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 12:32:28 UTC 2026 (Ubuntu 6.8.0-155.155-generic 6.8.12)
+--- auditd
+2026-12-14T14:19:20.422751+00:00 uball systemd[1]: Starting auditd.service - Security Auditing Service...
+2026-12-14T14:19:20.584757+00:00 uball auditd[663]: No plugins found, not dispatching events
+2026-12-14T14:19:20.594900+00:00 uball auditd[663]: Init complete, auditd 3.1.2 listening for events (startup state enable)
+2026-12-14T14:19:20.683284+00:00 uball augenrules[671]: /sbin/augenrules: No change
+--- timesyncd
+2026-12-14T14:19:20.577151+00:00 uball systemd[1]: Starting systemd-timesyncd.service - Network Time Synchronization...
+2026-12-14T14:19:20.870909+00:00 uball systemd[1]: Started systemd-timesyncd.service - Network Time Synchronization.
+2026-12-14T14:21:32.895208+00:00 uball systemd-timesyncd[662]: Contacted time server 185.125.190.56:123 (ntp.ubuntu.com).
+2026-12-14T14:21:32.895273+00:00 uball systemd-timesyncd[662]: Initial clock synchronization to Mon 2026-12-14 14:21:32.766918 UTC.

@@ -1,0 +1,14 @@
+
+Key Summary Report
+===========================
+total  key
+===========================
+15  elevation
+12  identite
+6  efm_demo
+2  privileges
+2  config_ssh
+1  config_audit
+1  config_aide
+1  base_aide
+1  journaux_audit

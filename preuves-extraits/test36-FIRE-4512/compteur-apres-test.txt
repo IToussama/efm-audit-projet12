@@ -1,0 +1,1 @@
+		ip saddr 192.168.2.0/24 tcp dport 22 counter packets 2 bytes 104 accept

@@ -1,0 +1,3 @@
+## EFM projet 12 - test 35 : surveillance du fichier de laboratoire
+## w = ecriture, a = changement d'attributs (droits, proprietaire)
+-w /etc/efm-audit/demo.conf -p wa -k efm_demo

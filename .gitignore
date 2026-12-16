@@ -1,0 +1,13 @@
+# Preuves brutes : conservees sur la VM (/var/local/efm-audit/preuves), jamais dans le depot
+*.db
+*.db.*
+lynis.log
+lynis-report.dat
+audit.log*
+*.journal
+efm-depot-export/
+*.tar.gz
+
+# Fichiers systeme Windows
+Thumbs.db
+desktop.ini

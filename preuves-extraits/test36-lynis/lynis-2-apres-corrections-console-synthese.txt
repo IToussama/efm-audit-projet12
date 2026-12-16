@@ -1,0 +1,14 @@
+  Lynis security scan details:
+
+  Hardening index : 60 [############        ]
+  Tests performed : 262
+  Plugins enabled : 1
+
+  Components:
+  - Firewall               [V]
+  - Malware scanner        [X]
+
+  Scan mode:
+  Normal [V]  Forensics [ ]  Integration [ ]  Pentest [ ]
+
+  Lynis modules:

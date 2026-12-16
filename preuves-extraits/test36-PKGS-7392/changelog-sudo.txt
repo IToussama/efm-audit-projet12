@@ -1,0 +1,15 @@
+Réception de :1 https://changelogs.ubuntu.com sudo 1.9.15p5-3ubuntu5.24.04.5 Changelog [120 kB]
+sudo (1.9.15p5-3ubuntu5.24.04.5) noble-security; urgency=medium
+
+  * SECURITY UPDATE: NULL pointer dereference in sudo_logsrvd after AlertMessage
+    - debian/patches/CVE-2026-150135.patch: sudo_logsrvd: Don't set
+      closure->evlog in store_alert_local() in logsrvd/logsrvd_local.c.
+    - CVE-2026-150135
+  * SECURITY UPDATE: NULL pointer dereference in sudo_logsrvd on log restart
+    - debian/patches/CVE-2026-149763.patch: sudo_logsrvd: fix NULL dereference
+      on restart when log_exit enabled in logsrvd/logsrvd_local.c.
+    - debian/patches/CVE-2026-149763-2.patch: new_logline: return false if
+      nothing was actually written to lbuf in lib/eventlog/eventlog.c.
+    - CVE-2026-149763
+
+ -- John Breton <john.breton@canonical.com>  Mon, 14 Dec 2026 11:38:13 -0500

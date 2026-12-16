@@ -1,0 +1,55 @@
+Start timestamp: 2026-12-14 14:50:34 +0000 (AIDE 0.18.6)
+AIDE found differences between database and filesystem!!
+
+Summary:
+  Total number of entries:	2
+  Added entries:		0
+  Removed entries:		0
+  Changed entries:		1
+
+---------------------------------------------------
+Changed entries:
+---------------------------------------------------
+
+f > ... mc..H     : /etc/efm-audit/demo.conf
+
+---------------------------------------------------
+Detailed information about changes:
+---------------------------------------------------
+
+File: /etc/efm-audit/demo.conf
+ Size      : 87                               | 104
+ Mtime     : 2026-12-13 17:19:26 +0000        | 2026-12-14 14:48:44 +0000
+ Ctime     : 2026-12-13 17:19:40 +0000        | 2026-12-14 14:48:44 +0000
+ SHA512    : IQVLwMv8ZEy4sLWR+1J/y1FkvzBRkjVH | 9Ojt1jBi8vxqM+QUJe2nSqRrTye+Meqj
+             hi+JCdLOaHVKEEB6J1NPwJkIhxGreaOD | tpF0agtbBSyD0WF1B2ucJPNJl9qIMzbx
+             GHuTwpDHV425BR+MMRxcBQ==         | wiOI6pzRx4PAKTReH6P/+g==
+
+
+---------------------------------------------------
+The attributes of the (uncompressed) database(s):
+---------------------------------------------------
+
+/var/lib/aide-efm/aide.db
+ MD5       : NCxcyP0WLy3UX/+WZUCUTw==
+ SHA1      : Yzx/AGb6ZnptwUXtWyDbEszp54I=
+ SHA256    : oDwBNunLZct5zgj2H5SRcjqM+fmB/mIN
+             hDPSK1aOAM0=
+ SHA512    : syBqE7Rhea/srVbAUosHtdMIXfZYDfeN
+             dfmwx3MdqlqwPnsdCx3d0+PHYi65eOey
+             wN39kZpjzwqzhTCs0lDz+w==
+ RMD160    : 2HUJp/nKXjVJPWTqUHzWd3OlXQI=
+ TIGER     : OsMp/1zYEAjGHQ7clVWqep1zZVBY6KT5
+ CRC32     : XeUIUA==
+ CRC32B    : XoMjyQ==
+ HAVAL     : qgG5k0Co0X54K9WroLObDvh+wdaF2e/o
+             GSTzVYDPxyE=
+ WHIRLPOOL : FrxHk7ZUNfyLncFOIHQTl4jGc2WMIe//
+             tLP1rgVL/7kWdHmUHi5YpZPPNM8RdLno
+             nQciYJ7OMKCMTK7FBpzphQ==
+ GOST      : lmNcD9A66z78mCPJn3khNDpsBNigB+xh
+             IhkO4RwkEUU=
+
+
+End timestamp: 2026-12-14 14:50:34 +0000 (run time: 0m 0s)
+check code=4

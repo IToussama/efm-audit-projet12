@@ -1,0 +1,8 @@
+mar. 15 déc. 2026 11:12:27 UTC
+total 8
+drwx------  2 _aide root 4096 déc.  15 07:31 .
+drwxr-xr-x 47 root  root 4096 déc.  13 17:21 ..
+database_in=file:/var/lib/aide/aide.db
+database_out=file:/var/lib/aide/aide.db.new
+database_new=file:/var/lib/aide/aide.db.new
+database_attrs = Checksums

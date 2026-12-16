@@ -1,0 +1,9 @@
+lynis-initial-20261212T184354Z : hardening_index=63
+lynis-apres-mises-a-jour-20261215T161043Z : hardening_index=65
+--- '<' = disparu, '>' = apparu (initial -> final)
+< suggestion[]=ACCT-9630|Audit daemon is enabled with an empty ruleset. Disable the daemon or define rules
+> suggestion[]=AUTH-9284|Look at the locked accounts and consider removing them
+> suggestion[]=FIRE-4513|Check iptables rules to see which rules are currently not used
+< suggestion[]=LOGG-2190|Check what deleted files are still in use and why.
+< warning[]=FINT-4316|No AIDE database was found, needed for AIDE functionality
+< warning[]=FIRE-4512|iptables module(s) loaded, but no rules active

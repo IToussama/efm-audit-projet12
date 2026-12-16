@@ -1,0 +1,9 @@
+lun. 14 déc. 2026 14:24:44 UTC
+2026-12-14 14:16:03
+--- regles chargees
+-w /etc/efm-audit/demo.conf -p wa -k efm_demo
+--- ufw
+Status: active
+
+To                         Action      From
+--- session: loginuid=1000 sessionid=3

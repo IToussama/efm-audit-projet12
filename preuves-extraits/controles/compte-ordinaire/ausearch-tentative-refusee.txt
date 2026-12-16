@@ -1,0 +1,6 @@
+----
+type=PROCTITLE msg=audit(14/12/2026 18:29:26.374:763) : proctitle=sh -c echo x >> /etc/efm-audit/demo.conf 
+type=PATH msg=audit(14/12/2026 18:29:26.374:763) : item=1 name=/etc/efm-audit/demo.conf inode=396076 dev=fc:00 mode=file,644 ouid=root ogid=root rdev=00:00 nametype=NORMAL cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=PATH msg=audit(14/12/2026 18:29:26.374:763) : item=0 name=/etc/efm-audit/ inode=396075 dev=fc:00 mode=dir,755 ouid=root ogid=root rdev=00:00 nametype=PARENT cap_fp=none cap_fi=none cap_fe=0 cap_fver=0 cap_frootid=0 
+type=CWD msg=audit(14/12/2026 18:29:26.374:763) : cwd=/home/oussama 
+type=SYSCALL msg=audit(14/12/2026 18:29:26.374:763) : arch=x86_64 syscall=openat success=no exit=EACCES(Permission denied) a0=AT_FDCWD a1=0x5f5740fb85f8 a2=O_WRONLY|O_CREAT|O_APPEND a3=0x1b6 items=2 ppid=1930 pid=1932 auid=oussama uid=efm-user gid=efm-user euid=efm-user suid=efm-user fsuid=efm-user egid=efm-user sgid=efm-user fsgid=efm-user tty=pts2 ses=3 comm=sh exe=/usr/bin/dash subj=unconfined key=efm_demo 

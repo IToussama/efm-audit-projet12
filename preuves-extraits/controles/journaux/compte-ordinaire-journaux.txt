@@ -1,0 +1,5 @@
+REFUSE   : ecrire /var/log/syslog
+REFUSE   : creer/supprimer dans /var/log
+REFUSE   : creer/supprimer dans /var/log/audit
+REFUSE   : lire le journal systeme journald
+REFUSE   : ecrire /var/lib/aide (base systeme)

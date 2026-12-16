@@ -1,0 +1,7 @@
+----
+type=USER_CMD msg=audit(14/12/2026 14:48:44.871:286) : pid=1460 uid=oussama auid=oussama ses=3 subj=unconfined msg='cwd=/home/oussama cmd=tee -a /etc/efm-audit/demo.conf exe=/usr/bin/sudo terminal=pts/0 res=success' 
+----
+--
+----
+type=USER_CMD msg=audit(14/12/2026 14:49:24.546:295) : pid=1465 uid=oussama auid=oussama ses=3 subj=unconfined msg='cwd=/home/oussama cmd=stat -c %n %A %U:%G taille=%s inode=%i mtime=%y ctime=%z /etc/efm-audit/demo.conf exe=/usr/bin/sudo terminal=pts/0 res=success' 
+----

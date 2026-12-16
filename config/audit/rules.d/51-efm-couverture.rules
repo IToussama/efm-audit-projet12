@@ -1,0 +1,28 @@
+## EFM projet 12 - couverture auditd (fichiers sensibles, privileges, configuration de securite)
+
+## Fichiers d'identite et d'authentification
+-w /etc/passwd  -p wa -k identite
+-w /etc/shadow  -p wa -k identite
+-w /etc/group   -p wa -k identite
+-w /etc/gshadow -p wa -k identite
+
+## Attribution des privileges
+-w /etc/sudoers    -p wa -k privileges
+-w /etc/sudoers.d/ -p wa -k privileges
+
+## Execution avec une identite effective differente de l'identite reelle (sudo, su, setuid)
+-a always,exit -F arch=b64 -S execve -C euid!=uid -F auid!=unset -k elevation
+-a always,exit -F arch=b32 -S execve -C euid!=uid -F auid!=unset -k elevation
+
+## Configuration de l'audit, d'AIDE et de SSH
+-w /etc/audit/             -p wa -k config_audit
+-w /etc/aide/              -p wa -k config_aide
+-w /var/lib/aide-efm/      -p wa -k base_aide
+-w /etc/ssh/sshd_config    -p wa -k config_ssh
+-w /etc/ssh/sshd_config.d/ -p wa -k config_ssh
+
+## Intervention humaine sur les journaux d'audit (auditd lui-meme a auid=unset : exclu)
+-a always,exit -F dir=/var/log/audit/ -F perm=wa -F auid>=1000 -F auid!=unset -k journaux_audit
+
+## L'auid ne peut plus etre modifie une fois fixe a la connexion
+--loginuid-immutable

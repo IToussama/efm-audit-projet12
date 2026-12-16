@@ -1,0 +1,3 @@
+Status: active
+regles auditd : 15
+loginuid_immutable 1 locked

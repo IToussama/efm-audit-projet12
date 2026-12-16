@@ -1,0 +1,12 @@
+identite : uid=1001(efm-user) gid=1001(efm-user) groups=1001(efm-user)
+REFUSE   : ecrire dans demo.conf (tentative reelle)
+REFUSE   : lire /var/log/audit/audit.log
+REFUSE   : ecrire /var/log/audit/audit.log
+REFUSE   : lister le dossier de preuves
+REFUSE   : lire la base AIDE du labo
+REFUSE   : modifier la config AIDE du labo
+REFUSE   : lister /etc/audit/rules.d
+REFUSE   : consulter les regles auditd
+REFUSE   : lire /var/log/syslog
+REFUSE   : lire /var/log/auth.log
+REFUSE   : utiliser sudo

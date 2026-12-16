@@ -1,0 +1,1 @@
+/etc/efm-audit/demo.conf -rw-r--r-- root:root taille=87 inode=396076 mtime=2026-12-13 17:19:26.949147089 +0000

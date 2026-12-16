@@ -1,0 +1,6 @@
+Running aide --init...
+total 49168
+drwx------  2 _aide root      4096 déc.  15 11:22 .
+drwxr-xr-x 47 root  root      4096 déc.  13 17:21 ..
+-rw-------  1 root  root  25168528 déc.  15 11:22 aide.db
+-rw-------  1 _aide _aide 25168528 déc.  15 11:22 aide.db.new

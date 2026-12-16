@@ -1,0 +1,10 @@
+date_utc=20261215T123702Z
+operateur=oussama
+hote=uball
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+6.8.0-155-generic
+commande=lynis audit system --quick --no-colors
+aide	0.18.6-2ubuntu0.1
+aide-common	0.18.6-2ubuntu0.1
+auditd	1:3.1.2-2.1ubuntu0.1
+lynis	3.0.9-1

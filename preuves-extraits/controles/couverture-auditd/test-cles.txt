@@ -1,0 +1,30 @@
+privileges : 1 evenement(s) d'action
+syscall=fchmodat
+success=yes
+auid=oussama
+euid=root
+comm=chmod
+config_ssh : 1 evenement(s) d'action
+syscall=fchmodat
+success=yes
+auid=oussama
+euid=root
+comm=chmod
+config_aide : 1 evenement(s) d'action
+syscall=fchmodat
+success=yes
+auid=oussama
+euid=root
+comm=chmod
+base_aide : 2 evenement(s) d'action
+syscall=openat
+success=yes
+auid=oussama
+euid=root
+comm=touch
+journaux_audit : 2 evenement(s) d'action
+syscall=openat
+success=yes
+auid=oussama
+euid=root
+comm=touch

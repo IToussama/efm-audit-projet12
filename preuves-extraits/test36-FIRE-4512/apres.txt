@@ -1,0 +1,18 @@
+dim. 13 déc. 2026 17:06:44 UTC
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    192.168.2.0/24             # SSH admin depuis le reseau du labo
+
+--- service
+enabled
+ENABLED=yes
+--- nft (extrait)
+# Warning: table ip filter is managed by iptables-nft, do not touch!
+# Warning: table ip6 filter is managed by iptables-nft, do not touch!
+	chain ufw-user-input {
+		ip saddr 192.168.2.0/24 tcp dport 22 counter packets 0 bytes 0 accept
